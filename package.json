@@ -1,7 +1,7 @@
 {
-  "name": "node-ts",
-  "version": "0.0.2",
-  "description": "Minimalistic boilerplate to quick-start Node.js development in TypeScript.",
+  "name": "blockchain-monitor",
+  "version": "0.0.1",
+  "description": "an easy boilerplate to create a monitor over EVM blockchains.",
   "type": "module",
   "engines": {
     "node": ">= 18.12"
