@@ -32,9 +32,13 @@
   },
   "license": "Apache-2.0",
   "dependencies": {
+    "@prisma/client": "^7.2.0",
+    "axios": "^1.13.2",
     "cron": "^4.3.3",
+    "ethers": "^6.16.0",
+    "prisma": "^7.2.0",
     "tslib": "~2.6.3",
-    "useless-helpers": "^0.0.26"
+    "useless-helpers": "^0.0.27"
   },
   "volta": {
     "node": "18.12.1"

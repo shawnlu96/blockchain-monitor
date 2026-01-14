@@ -31,3 +31,5 @@ build/
 # Ignore all env files
 .env
 env/
+
+/generated/prisma

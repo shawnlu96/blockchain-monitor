@@ -21,7 +21,8 @@ export abstract class CronTaskBase {
     this.cronJob = CronJob.from({
       cronTime: this.cronExpression,
       onTick: async () => await this.startTask(),
-      start: this.runOnInit,
+      start: true,
+      runOnInit: this.runOnInit,
       timeZone: 'UTC',
       waitForCompletion: true,
       ...params,
